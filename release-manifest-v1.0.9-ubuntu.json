@@ -5,6 +5,14 @@
     "source_input_unchanged": true,
     "workflow_tests_passed": 5
   },
+  "anonymous_download_verification": {
+    "anonymous_download": "passed",
+    "asset_count": 1,
+    "bytes": 70217640,
+    "installer_only": true,
+    "sha256": "9d24c48597251037e18031b37cd114aa2a0695c1142c4626e3212e6e33a2e878",
+    "url": "https://github.com/UsamaFathi/Odoo-Addon-Migrator-Releases/releases/download/v1.0.9-ubuntu/OdooAddonMigrator_1.0.9_amd64.deb"
+  },
   "application_source_commit": "aaadf48e33ee1629fce10d1d819a8f70a30decc5",
   "application_tests": {
     "errors": 0,

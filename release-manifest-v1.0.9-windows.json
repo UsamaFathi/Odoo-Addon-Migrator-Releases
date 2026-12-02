@@ -5,6 +5,14 @@
     "source_input_unchanged": true,
     "workflow_tests_passed": 5
   },
+  "anonymous_download_verification": {
+    "anonymous_download": "passed",
+    "asset_count": 1,
+    "bytes": 57200650,
+    "installer_only": true,
+    "sha256": "a49280eb42d4eada567217398c1e1a9374579924b914aa1ba90d96efcd362af8",
+    "url": "https://github.com/UsamaFathi/Odoo-Addon-Migrator-Releases/releases/download/v1.0.9-windows/OdooAddonMigrator_Setup.exe"
+  },
   "application_source_commit": "aaadf48e33ee1629fce10d1d819a8f70a30decc5",
   "application_tests": {
     "errors": 0,
