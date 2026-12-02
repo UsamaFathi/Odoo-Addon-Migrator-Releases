@@ -1,55 +1,26 @@
 # Odoo Addon Migrator
 
-Desktop migration assistant for custom Odoo addons, supporting forward upgrades along Odoo 14 -> 15 -> 16 -> 17 -> 18 -> 19.
+Desktop migration assistant for custom Odoo addons. Compose forward upgrades across Odoo 14 through 20.
 
-## Download v1.0.8
+## Download v1.0.9
 
 | Platform | Installer | Tested environment |
 |---|---|---|
-| Windows x86_64 | [Download Windows installer](https://github.com/UsamaFathi/Odoo-Addon-Migrator-Releases/releases/download/v1.0.8-windows/OdooAddonMigrator_Setup.exe) | Windows, Python 3.12 bundled |
-| Ubuntu x86_64 | [Download Debian installer](https://github.com/UsamaFathi/Odoo-Addon-Migrator-Releases/releases/download/v1.0.8-ubuntu/OdooAddonMigrator_1.0.8_amd64.deb) | Ubuntu 22.04.5 LTS |
+| Windows x86_64 | [Windows setup](https://github.com/UsamaFathi/Odoo-Addon-Migrator-Releases/releases/download/v1.0.9-windows/OdooAddonMigrator_Setup.exe) | Windows with Python 3.12 bundled |
+| Ubuntu x86_64 | [Debian installer](https://github.com/UsamaFathi/Odoo-Addon-Migrator-Releases/releases/download/v1.0.9-ubuntu/OdooAddonMigrator_1.0.9_amd64.deb) | Ubuntu 22.04.5 LTS |
 
-Each release has one installer asset. No portable ZIP or tarball is published. Existing 1.0.7 and 1.0.6 releases remain available in [release history](https://github.com/UsamaFathi/Odoo-Addon-Migrator-Releases/releases).
+Run the Windows setup or install the Debian file with `sudo apt install ./OdooAddonMigrator_1.0.9_amd64.deb`. [Earlier releases](https://github.com/UsamaFathi/Odoo-Addon-Migrator-Releases/releases) remain available.
 
-## Changes in 1.0.8
+## Migration Agent
 
-- Newly trained, source-free schema-7 Community Brain with Python, XML, JavaScript and security compatibility facts.
-- Import/export, model/decorator, XML data-tag/model-field, JavaScript export and downstream dependency checks.
-- 23 additional guarded runtime-failure families, retaining the prior 85-case review catalog and contextual mappings.
-- Correct target manifest versions, including duplicate keys and target-specific grammar.
-- Existing view/XPath intelligence, Python tree/list actions, settings, column visibility, chatter and folder-handling safeguards retained.
+Run a normal migration into a separate output folder. Use **Migration Agent** with a local JSON configuration to investigate a supported failure in one migrated addon. The agent checks the effective Odoo view, makes a staged candidate, and verifies it with addon tests in a fresh local database. It records each attempt and leaves ambiguous changes for review. See the [local setup guide](MIGRATION_AGENT.md).
 
-Report cases remain contextual review knowledge. File inventory does not imply complete semantic migration of every file type. The tool preserves the original addon tree and writes a separate output with a report and diff.
+Ordinary migration uses the bundled Community Brain without an Odoo source checkout. Agent runs require local source and target Odoo and PostgreSQL. Enterprise overlays and customer code stay local.
 
-## Install and use
+## Validation and checksums
 
-Windows: run the setup executable, launch the application, select the original addons folder and the actual source/target versions, then migrate into a separate destination. Keep the complete installed application directory intact.
+The packaged application was installed and smoke tested on both platforms. The focused Odoo 19 to 20 inventory case passed five workflow tests after staged repairs. Validate other addons and database upgrades in their target environments.
 
-Ubuntu:
-
-```bash
-sudo apt install ./OdooAddonMigrator_1.0.8_amd64.deb
-odoo-addon-migrator
-```
-
-End users do not need Python, official Odoo sources, training setup or CUDA. Public installers contain only Community-derived facts/model parameters. Enterprise overlays, raw Odoo source, customer addons and training caches are not redistributed.
-
-## Validation and limits
-
-Windows and Ubuntu: **586 application tests passed on each platform**, zero failures or skips. Compiled-payload regressions and installer install/startup/removal passed; Windows acceptance preserved the existing user installation. Ubuntu startup passed both offscreen and X11 checks.
-
-The Community-only runtime passed source-free migration smoke tests with original input preservation and an expected removed-model blocker. Owner training regressions: **443 passed**. Schema 7 contains 210,564 examples, 17,319 view transitions and 84,699 anchor transitions. Source commits, fingerprints, measured metrics and installer SHA256 values are in the platform manifests. Full anonymous downloads of both installers matched the validated local SHA256 values.
-
-Static validation and canonical source knowledge do not prove an actual database's effective views or business compatibility. The customer Odoo install/workflow corpus was NOT_RUN. Test the migrated addon in the target Odoo environment before production. View retrieval metrics use retained-field identity proxies; they do not establish replacement precision for removed fields. The five-group 18-to-19 method holdout is small and does not establish universal rename coverage.
-
-## Checksums and details
-
-- [SHA256 checksums](SHA256SUMS-v1.0.8.txt)
-- [Windows release notes](RELEASE_NOTES_v1.0.8.md) and [manifest](release-manifest-v1.0.8-windows.json)
-- [Ubuntu release notes](RELEASE_NOTES_v1.0.8_UBUNTU.md) and [manifest](release-manifest-v1.0.8-ubuntu.json)
-
-## Feedback
-
-Use Issues for bug reports. Do not post credentials, customer data, proprietary source, Enterprise files or private logs publicly. The Windows installer may be unsigned and Microsoft SmartScreen may display a warning.
-
-This repository distributes public installers and documentation. The application source repository is private.
+- [SHA256 checksums](SHA256SUMS-v1.0.9.txt)
+- [Windows manifest](release-manifest-v1.0.9-windows.json) and [notes](RELEASE_NOTES_v1.0.9.md)
+- [Ubuntu manifest](release-manifest-v1.0.9-ubuntu.json) and [notes](RELEASE_NOTES_v1.0.9_UBUNTU.md)

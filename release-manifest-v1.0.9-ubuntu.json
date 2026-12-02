@@ -1,0 +1,47 @@
+{
+  "agent_runtime_validation": {
+    "fresh_database": true,
+    "path": "19->20",
+    "source_input_unchanged": true,
+    "workflow_tests_passed": 5
+  },
+  "application_source_commit": "aaadf48e33ee1629fce10d1d819a8f70a30decc5",
+  "application_tests": {
+    "errors": 0,
+    "failures": 0,
+    "passed": 663,
+    "skipped": 4,
+    "tests": 667
+  },
+  "asset_sha256": {
+    "OdooAddonMigrator_1.0.9_amd64.deb": "9d24c48597251037e18031b37cd114aa2a0695c1142c4626e3212e6e33a2e878"
+  },
+  "asset_sizes": {
+    "OdooAddonMigrator_1.0.9_amd64.deb": 70217640
+  },
+  "community_brain": {
+    "anchor_transitions": 105094,
+    "fingerprint": "25c68cb42051e3b511a0a79754988cd1aedb6060c1bf5906fcc372e98400663a",
+    "schema": 8,
+    "training_examples": 274372,
+    "view_transitions": 21664
+  },
+  "community_brain_sha256": "fc4b0be63cd550af8b11b96af1449c2296095d7b5c2d27cc4f2185e952e47389",
+  "enterprise_overlay_included": false,
+  "installer_acceptance": {
+    "community_hash_verified": true,
+    "enterprise_overlay_included": false,
+    "installed_offscreen_smoke": "passed",
+    "installed_payload_verified": true,
+    "installed_x11_smoke": "passed",
+    "product_version": "1.0.9",
+    "uninstall": "passed"
+  },
+  "installer_only": true,
+  "notebook_regressions": {
+    "failed": 0,
+    "passed": 516
+  },
+  "platform": "ubuntu",
+  "version": "1.0.9"
+}
