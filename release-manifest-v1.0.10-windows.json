@@ -43,6 +43,15 @@
   },
   "installer_only": true,
   "platform": "windows",
+  "public_download_verification": {
+    "anonymous_download": "passed",
+    "asset_count": 1,
+    "bytes": 57230453,
+    "installer_only": true,
+    "release_id": 467803804,
+    "sha256": "4a14d1b870577b30f9df52f68bfb6a17138d767f5d814f61f7be5e0fdf8e602e",
+    "url": "https://github.com/UsamaFathi/Odoo-Addon-Migrator-Releases/releases/download/v1.0.10-windows/OdooAddonMigrator_Setup.exe"
+  },
   "source_archive_sha256": "1f0c05b6b3d38f430312a720ae0505f5f6fe7ecc73c3c30be23f0d96cb184b0f",
   "version": "1.0.10",
   "workflow_validation": {
