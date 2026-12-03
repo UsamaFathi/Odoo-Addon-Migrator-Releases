@@ -1,6 +1,40 @@
 # Migration Agent
 
-Use **Migration Agent** in the desktop header. Select one migrated addon and an
+## Validate during migration
+
+In the desktop Project screen, enable **Validate in local Odoo** and select a
+JSON runtime configuration when starting migration. The CLI accepts the same
+file with `--runtime-config` when running the project from source.
+
+Use the configuration below and omit `addon_root`. The migration supplies the
+staged addons. Adjust `source_addons` to match the selected starting version.
+The source and target versions in the JSON may be omitted or must match the
+selected migration.
+
+Each attempt first installs the requested top-level addons on a fresh local
+PostgreSQL database. If that succeeds, their tests run in another fresh database.
+Local configurations must point to
+trusted executables and addon trees. Use a dedicated local PostgreSQL instance
+or role for validation. The agent retains attempt logs and staged copies in
+`OUTPUT-validation` next to the output. The migration report links to that
+evidence and shows test coverage by addon in its JSON. The CLI returns exit
+code 3 when a requested validation leaves the output blocked or under review.
+
+The output receives candidate repairs only after the project installs, the
+test threshold is met, and every repaired addon ran tests. A confirmed
+failure blocks the output. Missing tests or unproven repairs require review.
+The customer-database upgrade remains a separate gate. Without a runtime
+configuration the migration performs static checks only.
+
+The static migration also catches up guarded legacy view modifiers, tree
+view architecture and Python/XML action modes when the corresponding
+transition predates the selected starting version. Unsupported expressions
+and view contexts remain review items.
+
+## Investigate a single addon
+
+Use **Migration Agent** in the desktop header or run
+`odoo-migrator agent CONFIG OUTPUT`. Select one migrated addon and an
 existing local target Odoo installation with the addon's dependencies.
 The agent uses the supplied source Community addons to trace the old view
 and inspects the target runtime's combined view.
@@ -52,5 +86,8 @@ deploying. The original addon remains untouched.
 
 The agent handles supported inherited views and precise ORM test call repairs. Legacy
 access policies and Python import redesigns receive diagnostic guidance.
+For a failed private override with a bare `@api.returns('self')`, it may
+remove that decorator if the old native method used the same decorator
+and the new native method has the same signature and body without it.
 Database upgrades, permission policy, and workflows without tests need their
 own validation. Source trees and reports stay local.

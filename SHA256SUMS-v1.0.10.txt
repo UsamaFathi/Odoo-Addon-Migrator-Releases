@@ -1,0 +1,2 @@
+4a14d1b870577b30f9df52f68bfb6a17138d767f5d814f61f7be5e0fdf8e602e  OdooAddonMigrator_Setup.exe
+b586aa4776c077d3be99626472d534dda306f29dcb0552c42b8c66004814381c  OdooAddonMigrator_1.0.10_amd64.deb
