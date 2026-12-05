@@ -1,0 +1,56 @@
+{
+  "version": "1.0.11",
+  "platform": "windows",
+  "installer_only": true,
+  "application_source_commit": "1299e1115acff09c645095276951e662a91bf885",
+  "source_archive_sha256": "0a3674015cb9017feed35c2e93bb860ad757464d7347fe6ace8e77f7b04835bb",
+  "community_brain": {
+    "schema": 8,
+    "sha256": "fc4b0be63cd550af8b11b96af1449c2296095d7b5c2d27cc4f2185e952e47389",
+    "versions": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  "triage": {
+    "sha256": "092ecc839a6086abc019fdcd590e78a544530e3634cc8914ae6631a4f8942160",
+    "training_groups": 12,
+    "held_out_groups": 21,
+    "correct_links": 6,
+    "abstentions": 15,
+    "incorrect_links": 0
+  },
+  "enterprise_overlay_included": false,
+  "asset_sha256": {
+    "OdooAddonMigrator_Setup.exe": "06fcb201006574cb98b978e7aa6f076080e47405fa02ba9099ce82ef01c2c7b4"
+  },
+  "asset_sizes": {
+    "OdooAddonMigrator_Setup.exe": 57256110
+  },
+  "application_tests": {
+    "tests": 696,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "passed": 696
+  },
+  "installer_acceptance": {
+    "installed_folder_selection_smoke": "passed",
+    "community_hash_verified": true,
+    "enterprise_overlay_included": false,
+    "uninstall": "passed",
+    "triage_model_verified": true,
+    "python_dll_present": true,
+    "legacy_metadata_cleanup_verified": true,
+    "test_app_id_used": true,
+    "original_installation_unchanged": true,
+    "installed_payload_verified": true,
+    "product_version": "1.0.11",
+    "authenticode": "NotSigned"
+  }
+}

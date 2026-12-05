@@ -20,6 +20,10 @@ or role for validation. The agent retains attempt logs and staged copies in
 evidence and shows test coverage by addon in its JSON. The CLI returns exit
 code 3 when a requested validation leaves the output blocked or under review.
 
+Starting in v1.0.11, the agent uses bundled triage coefficients to link
+reproduced failures to existing migration findings. It records the evidence
+and abstains when the match is unclear. A ranked link is a diagnosis aid.
+
 The output receives candidate repairs only after the project installs, the
 test threshold is met, and every repaired addon ran tests. A confirmed
 failure blocks the output. Missing tests or unproven repairs require review.
